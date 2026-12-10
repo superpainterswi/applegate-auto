@@ -21,14 +21,244 @@
 
 <section class="wrap section">
   <h1>Inventory</h1>
-  <p>0 cars available. Every car is bought to order after you commit. <a href="/applegate-auto/how-it-works/">How it works</a>.</p>
+  <p>23 cars available. Every car is bought to order after you commit. <a href="/applegate-auto/how-it-works/">How it works</a>.</p>
   <form class="filters" id="filters" aria-label="Filter inventory" hidden>
-    <label>Make <select name="make"><option value="">All</option></select></label>
+    <label>Make <select name="make"><option value="">All</option><option value="Chevrolet">Chevrolet</option><option value="Dodge">Dodge</option><option value="Ford">Ford</option><option value="GMC">GMC</option><option value="Honda">Honda</option><option value="Hyundai">Hyundai</option><option value="Jeep">Jeep</option><option value="Nissan">Nissan</option><option value="Ram">Ram</option><option value="Subaru">Subaru</option><option value="Toyota">Toyota</option></select></label>
     <label>Max price <select name="max"><option value="">Any</option><option>20000</option><option>22500</option><option>25000</option><option>30000</option><option>40000</option></select></label>
     <label>Sort <select name="sort"><option value="year-desc">Newest first</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="miles-asc">Lowest miles</option></select></label>
   </form>
   <p class="count" id="count" aria-live="polite"></p>
-  <ul class="grid" id="grid"></ul>
+  <ul class="grid" id="grid"><li class="card" data-make="Chevrolet" data-price="99000" data-year="2027" data-miles="5278" data-status="available">
+  <a href="/applegate-auto/inventory/2027-chevrolet-corvette-grand-sport/">
+    <div class="card-img"><img src="/applegate-auto/images/2027-chevrolet-corvette-grand-sport/t-01.jpg" alt="2027 Chevrolet Corvette Grand Sport" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2027 Chevrolet Corvette Grand Sport</h3>
+      <p class="price">$99,000</p>
+      <p class="meta">5,278 miles &middot; Evansville, WI</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Toyota" data-price="27700" data-year="2026" data-miles="35088" data-status="available">
+  <a href="/applegate-auto/inventory/2026-toyota-camry-le/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-toyota-camry-le/t-01.jpg" alt="2026 Toyota Camry LE" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 Toyota Camry LE</h3>
+      <p class="price">$27,700</p>
+      <p class="meta">35,088 miles &middot; Hybrid &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.1. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Nissan" data-price="73900" data-year="2026" data-miles="5469" data-status="available">
+  <a href="/applegate-auto/inventory/2026-nissan-armada-nismo/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-nissan-armada-nismo/t-01.jpg" alt="2026 Nissan Armada NISMO" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 Nissan Armada NISMO</h3>
+      <p class="price">$73,900</p>
+      <p class="meta">5,469 miles &middot; Gasoline &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ram" data-price="70000" data-year="2026" data-miles="6850" data-status="available">
+  <a href="/applegate-auto/inventory/2026-ram-3500-big-horn/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-ram-3500-big-horn/t-01.jpg" alt="2026 Ram 3500 Big Horn" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 Ram 3500 Big Horn</h3>
+      <p class="price">$70,000</p>
+      <p class="meta">6,850 miles &middot; Diesel &middot; Evansville, WI</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Toyota" data-price="44300" data-year="2026" data-miles="15283" data-status="available">
+  <a href="/applegate-auto/inventory/2026-toyota-4runner-sr5/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-toyota-4runner-sr5/t-01.jpg" alt="2026 Toyota 4Runner SR5" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 Toyota 4Runner SR5</h3>
+      <p class="price">$44,300</p>
+      <p class="meta">15,283 miles &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.2. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Toyota" data-price="44500" data-year="2026" data-miles="14449" data-status="available">
+  <a href="/applegate-auto/inventory/2026-toyota-4runner-sr5-2/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-toyota-4runner-sr5-2/t-01.jpg" alt="2026 Toyota 4Runner SR5" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 Toyota 4Runner SR5</h3>
+      <p class="price">$44,500</p>
+      <p class="meta">14,449 miles &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.3. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="54400" data-year="2025" data-miles="47909" data-status="available">
+  <a href="/applegate-auto/inventory/2025-chevrolet-suburban-lt/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-chevrolet-suburban-lt/t-01.jpg" alt="2025 Chevrolet Suburban LT" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Chevrolet Suburban LT</h3>
+      <p class="price">$54,400</p>
+      <p class="meta">47,909 miles &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ram" data-price="43900" data-year="2025" data-miles="20634" data-status="available">
+  <a href="/applegate-auto/inventory/2025-ram-1500-sport/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-ram-1500-sport/t-01.jpg" alt="2025 Ram 1500 Sport" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Ram 1500 Sport</h3>
+      <p class="price">$43,900</p>
+      <p class="meta">20,634 miles &middot; Gasoline &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="40500" data-year="2025" data-miles="36771" data-status="available">
+  <a href="/applegate-auto/inventory/2025-ford-f-150-hybrid-xlt/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-ford-f-150-hybrid-xlt/t-01.jpg" alt="2025 Ford F-150 Hybrid XLT" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Ford F-150 Hybrid XLT</h3>
+      <p class="price">$40,500</p>
+      <p class="meta">36,771 miles &middot; Hybrid &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Jeep" data-price="46400" data-year="2025" data-miles="9013" data-status="available">
+  <a href="/applegate-auto/inventory/2025-jeep-wrangler-rubicon/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-jeep-wrangler-rubicon/t-01.jpg" alt="2025 Jeep Wrangler Rubicon" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Jeep Wrangler Rubicon</h3>
+      <p class="price">$46,400</p>
+      <p class="meta">9,013 miles &middot; Gasoline &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="70000" data-year="2025" data-miles="20359" data-status="available">
+  <a href="/applegate-auto/inventory/2025-chevrolet-tahoe-rst/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-chevrolet-tahoe-rst/t-01.jpg" alt="2025 Chevrolet Tahoe RST" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Chevrolet Tahoe RST</h3>
+      <p class="price">$70,000</p>
+      <p class="meta">20,359 miles &middot; Evansville, WI</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Toyota" data-price="49500" data-year="2025" data-miles="30719" data-status="available">
+  <a href="/applegate-auto/inventory/2025-toyota-grand-highlander-limited-2/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-toyota-grand-highlander-limited-2/t-01.jpg" alt="2025 Toyota Grand Highlander Limited" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Toyota Grand Highlander Limited</h3>
+      <p class="price">$49,500</p>
+      <p class="meta">30,719 miles &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.1. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="35500" data-year="2024" data-miles="48317" data-status="available">
+  <a href="/applegate-auto/inventory/2024-chevrolet-silverado-1500-lt/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-chevrolet-silverado-1500-lt/t-01.jpg" alt="2024 Chevrolet Silverado 1500 LT" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Chevrolet Silverado 1500 LT</h3>
+      <p class="price">$35,500</p>
+      <p class="meta">48,317 miles &middot; Diesel &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="39500" data-year="2024" data-miles="15585" data-status="available">
+  <a href="/applegate-auto/inventory/2024-ford-bronco-big-bend/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-ford-bronco-big-bend/t-01.jpg" alt="2024 Ford Bronco Big Bend" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Ford Bronco Big Bend</h3>
+      <p class="price">$39,500</p>
+      <p class="meta">15,585 miles &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="GMC" data-price="63900" data-year="2024" data-miles="41916" data-status="available">
+  <a href="/applegate-auto/inventory/2024-gmc-yukon-xl-denali/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-gmc-yukon-xl-denali/t-01.jpg" alt="2024 GMC Yukon XL Denali" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 GMC Yukon XL Denali</h3>
+      <p class="price">$63,900</p>
+      <p class="meta">41,916 miles &middot; Gasoline &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="38000" data-year="2024" data-miles="39895" data-status="available">
+  <a href="/applegate-auto/inventory/2024-ford-f-150-xlt-supercrew-4wd/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-ford-f-150-xlt-supercrew-4wd/t-01.jpg" alt="2024 Ford F-150 XLT SuperCrew 4WD" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Ford F-150 XLT SuperCrew 4WD</h3>
+      <p class="price">$38,000</p>
+      <p class="meta">39,895 miles &middot; Delavan, WI</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Subaru" data-price="33900" data-year="2024" data-miles="29245" data-status="available">
+  <a href="/applegate-auto/inventory/2024-subaru-ascent-onyx-edition-limited-7-passenger/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-subaru-ascent-onyx-edition-limited-7-passenger/t-01.jpg" alt="2024 Subaru Ascent Onyx Edition Limited 7-Passenger" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Subaru Ascent Onyx Edition Limited 7-Passenger</h3>
+      <p class="price">$33,900</p>
+      <p class="meta">29,245 miles &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.6. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Jeep" data-price="31000" data-year="2023" data-miles="15152" data-status="available">
+  <a href="/applegate-auto/inventory/2023-jeep-wrangler-sport-s/">
+    <div class="card-img"><img src="/applegate-auto/images/2023-jeep-wrangler-sport-s/t-01.jpg" alt="2023 Jeep Wrangler Sport S" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2023 Jeep Wrangler Sport S</h3>
+      <p class="price">$31,000</p>
+      <p class="meta">15,152 miles &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Nissan" data-price="42900" data-year="2023" data-miles="42474" data-status="available">
+  <a href="/applegate-auto/inventory/2023-nissan-titan-pro-4x/">
+    <div class="card-img"><img src="/applegate-auto/images/2023-nissan-titan-pro-4x/t-01.jpg" alt="2023 Nissan Titan Pro-4X" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2023 Nissan Titan Pro-4X</h3>
+      <p class="price">$42,900</p>
+      <p class="meta">42,474 miles &middot; Gasoline &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Hyundai" data-price="19900" data-year="2023" data-miles="95116" data-status="available">
+  <a href="/applegate-auto/inventory/2023-hyundai-kona-sel/">
+    <div class="card-img"><img src="/applegate-auto/images/2023-hyundai-kona-sel/t-01.jpg" alt="2023 Hyundai Kona SEL" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2023 Hyundai Kona SEL</h3>
+      <p class="price">$19,900</p>
+      <p class="meta">95,116 miles &middot; Gasoline &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Honda" data-price="29400" data-year="2022" data-miles="45369" data-status="available">
+  <a href="/applegate-auto/inventory/2022-honda-accord-hybrid-sport/">
+    <div class="card-img"><img src="/applegate-auto/images/2022-honda-accord-hybrid-sport/t-01.jpg" alt="2022 Honda Accord Hybrid Sport" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2022 Honda Accord Hybrid Sport</h3>
+      <p class="price">$29,400</p>
+      <p class="meta">45,369 miles &middot; Hybrid &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="28500" data-year="2022" data-miles="56491" data-status="available">
+  <a href="/applegate-auto/inventory/2022-ford-explorer-hybrid-limited/">
+    <div class="card-img"><img src="/applegate-auto/images/2022-ford-explorer-hybrid-limited/t-01.jpg" alt="2022 Ford Explorer Hybrid Limited" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2022 Ford Explorer Hybrid Limited</h3>
+      <p class="price">$28,500</p>
+      <p class="meta">56,491 miles &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.2. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Dodge" data-price="37750" data-year="2016" data-miles="55943" data-status="available">
+  <a href="/applegate-auto/inventory/2016-dodge-challenger-srt-hellcat/">
+    <div class="card-img"><img src="/applegate-auto/images/2016-dodge-challenger-srt-hellcat/t-01.jpg" alt="2016 Dodge Challenger SRT Hellcat" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2016 Dodge Challenger SRT Hellcat</h3>
+      <p class="price">$37,750</p>
+      <p class="meta">55,943 miles &middot; Gasoline &middot; Milwaukee, WI</p>
+      <p class="meta condition">Grade 4.7. Accidents 0.</p>
+    </div>
+  </a>
+</li></ul>
 </section>
 </main>
 <footer class="site-footer">
