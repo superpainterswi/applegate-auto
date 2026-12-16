@@ -21,24 +21,14 @@
 
 <section class="wrap section">
   <h1>Inventory</h1>
-  <p>1 car available. Every car is bought to order after you commit. <a href="/applegate-auto/how-it-works/">How it works</a>.</p>
+  <p>0 cars available. Every car is bought to order after you commit. <a href="/applegate-auto/how-it-works/">How it works</a>.</p>
   <form class="filters" id="filters" aria-label="Filter inventory" hidden>
-    <label>Make <select name="make"><option value="">All</option><option value="Ford">Ford</option></select></label>
+    <label>Make <select name="make"><option value="">All</option></select></label>
     <label>Max price <select name="max"><option value="">Any</option><option>20000</option><option>22500</option><option>25000</option><option>30000</option><option>40000</option></select></label>
     <label>Sort <select name="sort"><option value="year-desc">Newest first</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="miles-asc">Lowest miles</option></select></label>
   </form>
   <p class="count" id="count" aria-live="polite"></p>
-  <ul class="grid" id="grid"><li class="card" data-make="Ford" data-price="32000" data-year="2023" data-miles="22822" data-status="available">
-  <a href="/applegate-auto/inventory/2023-ford-f-150-xlt-supercrew-4x4/">
-    <div class="card-img"><img src="/applegate-auto/images/2023-ford-f-150-xlt-supercrew-4x4/t-01.jpg" alt="2023 Ford F-150 XLT SuperCrew 4x4" loading="lazy" width="640" height="480"></div>
-    <div class="card-body">
-      <h3>2023 Ford F-150 XLT SuperCrew 4x4</h3>
-      <p class="price">$32,000</p>
-      <p class="meta">22,822 miles &middot; Delivered within a few days</p>
-      <p class="meta condition">Grade 4.3. Accidents 0.</p>
-    </div>
-  </a>
-</li></ul>
+  <ul class="grid" id="grid"></ul>
 </section>
 </main>
 <footer class="site-footer">
