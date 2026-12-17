@@ -21,14 +21,444 @@
 
 <section class="wrap section">
   <h1>Inventory</h1>
-  <p>0 cars available. Every car is bought to order after you commit. <a href="/applegate-auto/how-it-works/">How it works</a>.</p>
+  <p>43 cars available. Every car is bought to order after you commit. <a href="/applegate-auto/how-it-works/">How it works</a>.</p>
   <form class="filters" id="filters" aria-label="Filter inventory" hidden>
-    <label>Make <select name="make"><option value="">All</option></select></label>
+    <label>Make <select name="make"><option value="">All</option><option value="Cadillac">Cadillac</option><option value="Chevrolet">Chevrolet</option><option value="Ford">Ford</option><option value="GMC">GMC</option><option value="Jeep">Jeep</option><option value="Land Rover">Land Rover</option><option value="Lexus">Lexus</option><option value="Mercedes-Benz">Mercedes-Benz</option><option value="Ram">Ram</option><option value="Toyota">Toyota</option></select></label>
     <label>Max price <select name="max"><option value="">Any</option><option>20000</option><option>22500</option><option>25000</option><option>30000</option><option>40000</option></select></label>
     <label>Sort <select name="sort"><option value="year-desc">Newest first</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="miles-asc">Lowest miles</option></select></label>
   </form>
   <p class="count" id="count" aria-live="polite"></p>
-  <ul class="grid" id="grid"></ul>
+  <ul class="grid" id="grid"><li class="card" data-make="Chevrolet" data-price="99000" data-year="2027" data-miles="5278" data-status="available">
+  <a href="/applegate-auto/inventory/2027-chevrolet-corvette-grand-sport-coupe-3lt-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2027-chevrolet-corvette-grand-sport-coupe-3lt-4/t-01.jpg" alt="2027 Chevrolet Corvette Grand Sport Coupe 3LT" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2027 Chevrolet Corvette Grand Sport Coupe 3LT</h3>
+      <p class="price">$99,000</p>
+      <p class="meta">5,278 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="74500" data-year="2027" data-miles="249" data-status="available">
+  <a href="/applegate-auto/inventory/2027-chevrolet-tahoe-z71-2z7-5/">
+    <div class="card-img"><img src="/applegate-auto/images/2027-chevrolet-tahoe-z71-2z7-5/t-01.jpg" alt="2027 Chevrolet Tahoe Z71 2Z7" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2027 Chevrolet Tahoe Z71 2Z7</h3>
+      <p class="price">$74,500</p>
+      <p class="meta">249 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="48600" data-year="2026" data-miles="6497" data-status="available">
+  <a href="/applegate-auto/inventory/2026-ford-explorer-tremor-5/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-ford-explorer-tremor-5/t-01.jpg" alt="2026 Ford Explorer Tremor" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 Ford Explorer Tremor</h3>
+      <p class="price">$48,600</p>
+      <p class="meta">6,497 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Lexus" data-price="56805" data-year="2026" data-miles="1825" data-status="available">
+  <a href="/applegate-auto/inventory/2026-lexus-rx-350-premium-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-lexus-rx-350-premium-4/t-01.jpg" alt="2026 Lexus RX 350 Premium" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 Lexus RX 350 Premium</h3>
+      <p class="price">$56,805</p>
+      <p class="meta">1,825 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="53500" data-year="2026" data-miles="10559" data-status="available">
+  <a href="/applegate-auto/inventory/2026-chevrolet-traverse-rs-5/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-chevrolet-traverse-rs-5/t-01.jpg" alt="2026 Chevrolet Traverse RS" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 Chevrolet Traverse RS</h3>
+      <p class="price">$53,500</p>
+      <p class="meta">10,559 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.9. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Lexus" data-price="60805" data-year="2026" data-miles="9222" data-status="available">
+  <a href="/applegate-auto/inventory/2026-lexus-tx-350-premium-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-lexus-tx-350-premium-4/t-01.jpg" alt="2026 Lexus TX 350 Premium" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 Lexus TX 350 Premium</h3>
+      <p class="price">$60,805</p>
+      <p class="meta">9,222 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.9. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="GMC" data-price="66900" data-year="2026" data-miles="13688" data-status="available">
+  <a href="/applegate-auto/inventory/2026-gmc-sierra-1500-denali-ultimate-crew-cab-short-bed-5sb-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-gmc-sierra-1500-denali-ultimate-crew-cab-short-bed-5sb-4/t-01.jpg" alt="2026 GMC Sierra 1500 Denali Ultimate Crew Cab Short Bed 5SB" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 GMC Sierra 1500 Denali Ultimate Crew Cab Short Bed 5SB</h3>
+      <p class="price">$66,900</p>
+      <p class="meta">13,688 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.6. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="45600" data-year="2026" data-miles="5733" data-status="available">
+  <a href="/applegate-auto/inventory/2026-chevrolet-colorado-z71-crew-cab-medium-bed-4z7-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2026-chevrolet-colorado-z71-crew-cab-medium-bed-4z7-4/t-01.jpg" alt="2026 Chevrolet Colorado Z71 Crew Cab Medium Bed 4Z7" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2026 Chevrolet Colorado Z71 Crew Cab Medium Bed 4Z7</h3>
+      <p class="price">$45,600</p>
+      <p class="meta">5,733 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Toyota" data-price="32900" data-year="2025" data-miles="25411" data-status="available">
+  <a href="/applegate-auto/inventory/2025-toyota-prius-xle-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-toyota-prius-xle-4/t-01.jpg" alt="2025 Toyota Prius XLE" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Toyota Prius XLE</h3>
+      <p class="price">$32,900</p>
+      <p class="meta">25,411 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.6. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="44000" data-year="2025" data-miles="10445" data-status="available">
+  <a href="/applegate-auto/inventory/2025-ford-explorer-platinum-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-ford-explorer-platinum-4/t-01.jpg" alt="2025 Ford Explorer Platinum" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Ford Explorer Platinum</h3>
+      <p class="price">$44,000</p>
+      <p class="meta">10,445 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="GMC" data-price="73900" data-year="2025" data-miles="21496" data-status="available">
+  <a href="/applegate-auto/inventory/2025-gmc-yukon-at4-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-gmc-yukon-at4-4/t-01.jpg" alt="2025 GMC Yukon AT4" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 GMC Yukon AT4</h3>
+      <p class="price">$73,900</p>
+      <p class="meta">21,496 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ram" data-price="43900" data-year="2025" data-miles="20634" data-status="available">
+  <a href="/applegate-auto/inventory/2025-ram-1500-sport-crew-cab-short-bed-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-ram-1500-sport-crew-cab-short-bed-4/t-01.jpg" alt="2025 Ram 1500 Sport Crew Cab Short Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Ram 1500 Sport Crew Cab Short Bed</h3>
+      <p class="price">$43,900</p>
+      <p class="meta">20,634 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Cadillac" data-price="43900" data-year="2025" data-miles="9727" data-status="available">
+  <a href="/applegate-auto/inventory/2025-cadillac-xt4-sport-1sg-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-cadillac-xt4-sport-1sg-3/t-01.jpg" alt="2025 Cadillac XT4 Sport 1SG" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Cadillac XT4 Sport 1SG</h3>
+      <p class="price">$43,900</p>
+      <p class="meta">9,727 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.3. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="GMC" data-price="63900" data-year="2025" data-miles="48811" data-status="available">
+  <a href="/applegate-auto/inventory/2025-gmc-sierra-2500hd-denali-crew-cab-medium-bed-5sa-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-gmc-sierra-2500hd-denali-crew-cab-medium-bed-5sa-3/t-01.jpg" alt="2025 GMC Sierra 2500HD Denali Crew Cab Medium Bed 5SA" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 GMC Sierra 2500HD Denali Crew Cab Medium Bed 5SA</h3>
+      <p class="price">$63,900</p>
+      <p class="meta">48,811 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.3. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="54500" data-year="2025" data-miles="45378" data-status="available">
+  <a href="/applegate-auto/inventory/2025-chevrolet-suburban-lt-1lt-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-chevrolet-suburban-lt-1lt-3/t-01.jpg" alt="2025 Chevrolet Suburban LT 1LT" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Chevrolet Suburban LT 1LT</h3>
+      <p class="price">$54,500</p>
+      <p class="meta">45,378 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.1. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="GMC" data-price="57305" data-year="2025" data-miles="31599" data-status="available">
+  <a href="/applegate-auto/inventory/2025-gmc-sierra-1500-denali-ultimate-crew-cab-short-bed-5sb-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-gmc-sierra-1500-denali-ultimate-crew-cab-short-bed-5sb-3/t-01.jpg" alt="2025 GMC Sierra 1500 Denali Ultimate Crew Cab Short Bed 5SB" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 GMC Sierra 1500 Denali Ultimate Crew Cab Short Bed 5SB</h3>
+      <p class="price">$57,305</p>
+      <p class="meta">31,599 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.1. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Toyota" data-price="49000" data-year="2025" data-miles="30719" data-status="available">
+  <a href="/applegate-auto/inventory/2025-toyota-grand-highlander-limited-5/">
+    <div class="card-img"><img src="/applegate-auto/images/2025-toyota-grand-highlander-limited-5/t-01.jpg" alt="2025 Toyota Grand Highlander Limited" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2025 Toyota Grand Highlander Limited</h3>
+      <p class="price">$49,000</p>
+      <p class="meta">30,719 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.1. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="GMC" data-price="47000" data-year="2024" data-miles="58110" data-status="available">
+  <a href="/applegate-auto/inventory/2024-gmc-sierra-1500-denali-crew-cab-short-bed-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-gmc-sierra-1500-denali-crew-cab-short-bed-4/t-01.jpg" alt="2024 GMC Sierra 1500 Denali Crew Cab Short Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 GMC Sierra 1500 Denali Crew Cab Short Bed</h3>
+      <p class="price">$47,000</p>
+      <p class="meta">58,110 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="47800" data-year="2024" data-miles="22457" data-status="available">
+  <a href="/applegate-auto/inventory/2024-ford-f-150-hybrid-lariat-crew-cab-short-bed-7/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-ford-f-150-hybrid-lariat-crew-cab-short-bed-7/t-01.jpg" alt="2024 Ford F-150 Hybrid Lariat Crew Cab Short Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Ford F-150 Hybrid Lariat Crew Cab Short Bed</h3>
+      <p class="price">$47,800</p>
+      <p class="meta">22,457 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.8. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="62500" data-year="2024" data-miles="8171" data-status="available">
+  <a href="/applegate-auto/inventory/2024-ford-f-150-lariat-crew-cab-short-bed-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-ford-f-150-lariat-crew-cab-short-bed-4/t-01.jpg" alt="2024 Ford F-150 Lariat Crew Cab Short Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Ford F-150 Lariat Crew Cab Short Bed</h3>
+      <p class="price">$62,500</p>
+      <p class="meta">8,171 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.6. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="GMC" data-price="64900" data-year="2024" data-miles="35342" data-status="available">
+  <a href="/applegate-auto/inventory/2024-gmc-yukon-xl-at4-5/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-gmc-yukon-xl-at4-5/t-01.jpg" alt="2024 GMC Yukon XL AT4" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 GMC Yukon XL AT4</h3>
+      <p class="price">$64,900</p>
+      <p class="meta">35,342 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.6. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="38900" data-year="2024" data-miles="15585" data-status="available">
+  <a href="/applegate-auto/inventory/2024-ford-bronco-big-bend-5/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-ford-bronco-big-bend-5/t-01.jpg" alt="2024 Ford Bronco Big Bend" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Ford Bronco Big Bend</h3>
+      <p class="price">$38,900</p>
+      <p class="meta">15,585 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="48900" data-year="2024" data-miles="17156" data-status="available">
+  <a href="/applegate-auto/inventory/2024-ford-f-150-hybrid-lariat-crew-cab-short-bed-8/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-ford-f-150-hybrid-lariat-crew-cab-short-bed-8/t-01.jpg" alt="2024 Ford F-150 Hybrid Lariat Crew Cab Short Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Ford F-150 Hybrid Lariat Crew Cab Short Bed</h3>
+      <p class="price">$48,900</p>
+      <p class="meta">17,156 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="57700" data-year="2024" data-miles="29770" data-status="available">
+  <a href="/applegate-auto/inventory/2024-ford-f-150-hybrid-king-ranch-crew-cab-short-bed-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-ford-f-150-hybrid-king-ranch-crew-cab-short-bed-4/t-01.jpg" alt="2024 Ford F-150 Hybrid King Ranch Crew Cab Short Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Ford F-150 Hybrid King Ranch Crew Cab Short Bed</h3>
+      <p class="price">$57,700</p>
+      <p class="meta">29,770 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="GMC" data-price="40500" data-year="2024" data-miles="39938" data-status="available">
+  <a href="/applegate-auto/inventory/2024-gmc-sierra-1500-elevation-crew-cab-short-bed-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-gmc-sierra-1500-elevation-crew-cab-short-bed-4/t-01.jpg" alt="2024 GMC Sierra 1500 Elevation Crew Cab Short Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 GMC Sierra 1500 Elevation Crew Cab Short Bed</h3>
+      <p class="price">$40,500</p>
+      <p class="meta">39,938 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="45500" data-year="2024" data-miles="18951" data-status="available">
+  <a href="/applegate-auto/inventory/2024-ford-f-150-xlt-crew-cab-medium-bed-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-ford-f-150-xlt-crew-cab-medium-bed-4/t-01.jpg" alt="2024 Ford F-150 XLT Crew Cab Medium Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Ford F-150 XLT Crew Cab Medium Bed</h3>
+      <p class="price">$45,500</p>
+      <p class="meta">18,951 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.4. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="36500" data-year="2024" data-miles="42539" data-status="available">
+  <a href="/applegate-auto/inventory/2024-chevrolet-express-3500-lt-passenger-van-155-1in-wb-12-seat-5/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-chevrolet-express-3500-lt-passenger-van-155-1in-wb-12-seat-5/t-01.jpg" alt="2024 Chevrolet Express 3500 LT Passenger Van 155.1in WB (12-seat)" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Chevrolet Express 3500 LT Passenger Van 155.1in WB (12-seat)</h3>
+      <p class="price">$36,500</p>
+      <p class="meta">42,539 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.3. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="35500" data-year="2024" data-miles="45420" data-status="available">
+  <a href="/applegate-auto/inventory/2024-chevrolet-express-3500-lt-passenger-van-155-1in-wb-12-seat-6/">
+    <div class="card-img"><img src="/applegate-auto/images/2024-chevrolet-express-3500-lt-passenger-van-155-1in-wb-12-seat-6/t-01.jpg" alt="2024 Chevrolet Express 3500 LT Passenger Van 155.1in WB (12-seat)" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2024 Chevrolet Express 3500 LT Passenger Van 155.1in WB (12-seat)</h3>
+      <p class="price">$35,500</p>
+      <p class="meta">45,420 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.1. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Jeep" data-price="31500" data-year="2023" data-miles="17059" data-status="available">
+  <a href="/applegate-auto/inventory/2023-jeep-wrangler-willys-2-door-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2023-jeep-wrangler-willys-2-door-4/t-01.jpg" alt="2023 Jeep Wrangler Willys (2-door)" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2023 Jeep Wrangler Willys (2-door)</h3>
+      <p class="price">$31,500</p>
+      <p class="meta">17,059 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Jeep" data-price="24205" data-year="2023" data-miles="46468" data-status="available">
+  <a href="/applegate-auto/inventory/2023-jeep-wrangler-4xe-willys-4-door-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2023-jeep-wrangler-4xe-willys-4-door-4/t-01.jpg" alt="2023 Jeep Wrangler 4xe Willys 4-door" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2023 Jeep Wrangler 4xe Willys 4-door</h3>
+      <p class="price">$24,205</p>
+      <p class="meta">46,468 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="39805" data-year="2023" data-miles="5052" data-status="available">
+  <a href="/applegate-auto/inventory/2023-chevrolet-camaro-2lt-convertible-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2023-chevrolet-camaro-2lt-convertible-4/t-01.jpg" alt="2023 Chevrolet Camaro 2LT Convertible" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2023 Chevrolet Camaro 2LT Convertible</h3>
+      <p class="price">$39,805</p>
+      <p class="meta">5,052 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.8. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="23000" data-year="2023" data-miles="58974" data-status="available">
+  <a href="/applegate-auto/inventory/2023-ford-escape-st-line-elite-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2023-ford-escape-st-line-elite-4/t-01.jpg" alt="2023 Ford Escape ST-Line Elite" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2023 Ford Escape ST-Line Elite</h3>
+      <p class="price">$23,000</p>
+      <p class="meta">58,974 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.7. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Jeep" data-price="34500" data-year="2023" data-miles="43201" data-status="available">
+  <a href="/applegate-auto/inventory/2023-jeep-wrangler-4-door-high-altitude-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2023-jeep-wrangler-4-door-high-altitude-3/t-01.jpg" alt="2023 Jeep Wrangler 4-Door High Altitude" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2023 Jeep Wrangler 4-Door High Altitude</h3>
+      <p class="price">$34,500</p>
+      <p class="meta">43,201 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.3. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Chevrolet" data-price="39500" data-year="2023" data-miles="38058" data-status="available">
+  <a href="/applegate-auto/inventory/2023-chevrolet-silverado-1500-rst-crew-cab-short-bed-1sp-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2023-chevrolet-silverado-1500-rst-crew-cab-short-bed-1sp-3/t-01.jpg" alt="2023 Chevrolet Silverado 1500 RST Crew Cab Short Bed 1SP" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2023 Chevrolet Silverado 1500 RST Crew Cab Short Bed 1SP</h3>
+      <p class="price">$39,500</p>
+      <p class="meta">38,058 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.2. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="GMC" data-price="45000" data-year="2022" data-miles="41576" data-status="available">
+  <a href="/applegate-auto/inventory/2022-gmc-sierra-1500-at4-crew-cab-short-bed-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2022-gmc-sierra-1500-at4-crew-cab-short-bed-3/t-01.jpg" alt="2022 GMC Sierra 1500 AT4 Crew Cab Short Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2022 GMC Sierra 1500 AT4 Crew Cab Short Bed</h3>
+      <p class="price">$45,000</p>
+      <p class="meta">41,576 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.2. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="GMC" data-price="55000" data-year="2022" data-miles="42678" data-status="available">
+  <a href="/applegate-auto/inventory/2022-gmc-yukon-denali-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2022-gmc-yukon-denali-3/t-01.jpg" alt="2022 GMC Yukon Denali" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2022 GMC Yukon Denali</h3>
+      <p class="price">$55,000</p>
+      <p class="meta">42,678 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.2. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ram" data-price="44000" data-year="2022" data-miles="111520" data-status="available">
+  <a href="/applegate-auto/inventory/2022-ram-3500-limited-crew-cab-medium-bed-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2022-ram-3500-limited-crew-cab-medium-bed-3/t-01.jpg" alt="2022 Ram 3500 Limited Crew Cab Medium Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2022 Ram 3500 Limited Crew Cab Medium Bed</h3>
+      <p class="price">$44,000</p>
+      <p class="meta">111,520 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.1. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Jeep" data-price="22000" data-year="2021" data-miles="82188" data-status="available">
+  <a href="/applegate-auto/inventory/2021-jeep-wrangler-unlimited-4xe-sahara-high-altitude-4/">
+    <div class="card-img"><img src="/applegate-auto/images/2021-jeep-wrangler-unlimited-4xe-sahara-high-altitude-4/t-01.jpg" alt="2021 Jeep Wrangler Unlimited 4xe Sahara High Altitude" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2021 Jeep Wrangler Unlimited 4xe Sahara High Altitude</h3>
+      <p class="price">$22,000</p>
+      <p class="meta">82,188 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.8. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Mercedes-Benz" data-price="52600" data-year="2020" data-miles="66462" data-status="available">
+  <a href="/applegate-auto/inventory/2020-mercedes-benz-amg-gt-63-s-4matic-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2020-mercedes-benz-amg-gt-63-s-4matic-3/t-01.jpg" alt="2020 Mercedes-Benz AMG GT 63 S 4MATIC" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2020 Mercedes-Benz AMG GT 63 S 4MATIC</h3>
+      <p class="price">$52,600</p>
+      <p class="meta">66,462 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.4. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="46800" data-year="2019" data-miles="60513" data-status="available">
+  <a href="/applegate-auto/inventory/2019-ford-f-150-raptor-crew-cab-short-bed-5/">
+    <div class="card-img"><img src="/applegate-auto/images/2019-ford-f-150-raptor-crew-cab-short-bed-5/t-01.jpg" alt="2019 Ford F-150 Raptor Crew Cab Short Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2019 Ford F-150 Raptor Crew Cab Short Bed</h3>
+      <p class="price">$46,800</p>
+      <p class="meta">60,513 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 5. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Land Rover" data-price="19000" data-year="2019" data-miles="118267" data-status="available">
+  <a href="/applegate-auto/inventory/2019-land-rover-range-rover-sport-hse-5/">
+    <div class="card-img"><img src="/applegate-auto/images/2019-land-rover-range-rover-sport-hse-5/t-01.jpg" alt="2019 Land Rover Range Rover Sport HSE" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2019 Land Rover Range Rover Sport HSE</h3>
+      <p class="price">$19,000</p>
+      <p class="meta">118,267 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.7. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="14900" data-year="2019" data-miles="73752" data-status="available">
+  <a href="/applegate-auto/inventory/2019-ford-ecosport-se-5/">
+    <div class="card-img"><img src="/applegate-auto/images/2019-ford-ecosport-se-5/t-01.jpg" alt="2019 Ford EcoSport SE" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2019 Ford EcoSport SE</h3>
+      <p class="price">$14,900</p>
+      <p class="meta">73,752 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.6. Accidents 0.</p>
+    </div>
+  </a>
+</li><li class="card" data-make="Ford" data-price="20000" data-year="2019" data-miles="130176" data-status="available">
+  <a href="/applegate-auto/inventory/2019-ford-f-150-lariat-crew-cab-short-bed-3/">
+    <div class="card-img"><img src="/applegate-auto/images/2019-ford-f-150-lariat-crew-cab-short-bed-3/t-01.jpg" alt="2019 Ford F-150 Lariat Crew Cab Short Bed" loading="lazy" width="640" height="480"></div>
+    <div class="card-body">
+      <h3>2019 Ford F-150 Lariat Crew Cab Short Bed</h3>
+      <p class="price">$20,000</p>
+      <p class="meta">130,176 miles &middot; Delivered within a few days</p>
+      <p class="meta condition">Grade 4.3. Accidents 0.</p>
+    </div>
+  </a>
+</li></ul>
 </section>
 </main>
 <footer class="site-footer">
@@ -37,7 +467,7 @@
     <p><span class="placeholder">[Phone: Eric to add]</span> &middot; <span class="placeholder">[Email: Eric to add]</span></p>
     
     <p><span class="placeholder">[Dealer license #: Eric to add]</span></p>
-    <p class="small">Prices are the listed price. Taxes, title and registration fees are not included unless stated. Ask for an out-the-door quote. Vehicle details are provided in good faith from the seller's listing information; please confirm anything that matters to you before you commit. Inventory updated 2026-11-29.</p>
+    <p class="small">Prices are the listed price. Taxes, title and registration fees are not included unless stated. Ask for an out-the-door quote. Vehicle details are provided in good faith from the seller's listing information; please confirm anything that matters to you before you commit. Inventory updated 2026-12-16.</p>
   </div>
 </footer>
 <script src="/applegate-auto/assets/site.js" defer></script>
